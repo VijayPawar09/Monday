@@ -1,0 +1,70 @@
+flutter install check - flutter doctor 
+How to open command pallet - cltr + shift + p
+
+how to create project - cltr + shift + p and New project and select Empty Application 
+
+Folder -> lib -> main.dart(if you see an error then do) -> flutter pub get(run command in terminal) 
+
+How to run flutter project -> on the above of main() function in code in main.dart -> select devices -> select chrome 
+
+Main Process --------
+
+Create one file under the lib folder named app.dart(type stf(stateful)) 
+
+Sca'),
+)ffold -  App Bar
+            Body 
+
+
+appBar: AppBar(
+    title: const('Hello'),
+),
+body: const Center(
+    child: Text('Hello
+
+
+
+or 
+
+body: Column (
+    children :[
+        const SizeBox(height: 100),
+        Container(
+            width: double, infinity,
+            margin: const EdgeInsert.symmetric(horizantal: 20),
+            height: 100,
+            margin: 
+            color: Colors:red
+            child: const Text(
+                'Hello World',
+                color: Colors: white,
+                fontSize: 20,
+                fontWeight: fontWeight.w900,
+
+            )
+        )
+    ]
+)
+            
+
+--Google Fonts---- 
+cltr + shift + p -> sear
+
+
+-- How to use image : 
+1) Network Image:
+Image.network(
+    'Image Address',
+    width: 200,
+    height: 200,
+)
+
+2) Asset Image: 
+DownLoad image -> add it in the asset folder or DownLoad directly in the asset folder
+
+in the pubspace.yaml file -> and add this line -> asset/images
+
+Image.asset("asset/image_name.jpg")
+
+
+
